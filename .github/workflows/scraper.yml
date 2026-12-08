@@ -39,6 +39,7 @@ jobs:
         with:
           name: gabon-jobs-${{ github.run_number }}
           path: |
+            jobs.csv
             jobs_output_gabon.xlsx
             processed_jobs_gabon.csv
           retention-days: 30
